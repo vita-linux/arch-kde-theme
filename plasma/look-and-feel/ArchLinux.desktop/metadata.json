@@ -1,0 +1,23 @@
+{
+    "KPackageStructure": "Plasma/LookAndFeel",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Email": "NO email",
+                "Name": "KDE Visual Design Group",
+                "Name[es]": "El grupo de diseño visual de KDE",
+                "Name[zh_TW]": "test Visual Design Group"
+            }
+        ],
+        "Category": "",
+        "Description": "ArchLinux by: by KDE",
+        "Description[es]": "ArchLinux por KDE VDG",
+        "Description[zh_TW]": "由 KDE VDG 設計的",
+        "Id": "ArchLinux.desktop",
+        "License": "GPLv2+",
+        "Name": "ArchLinux",
+        "Name[es]": "ArchLinux",
+        "Name[zh_TW]": "ArchLinux",
+        "Website": "https://www.kde.org"
+    }
+}

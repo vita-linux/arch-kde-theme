@@ -1,0 +1,25 @@
+{
+    "KPlugin": {
+        "Authors": [
+            {
+                "Email": "NO email",
+                "Name": "KDE Visual Design Group",
+                "Name[es]": "El grupo de diseño visual de KDE",
+                "Name[zh_TW]": "KDE VDG 視覺設計組"
+            }
+        ],
+        "Category": "",
+        "Description": "KDE VDG",
+        "Description[es]": "KDE VDG",
+        "Description[zh_TW]": "KDE VDG 設計的 ArchLinux",
+        "EnabledByDefault": true,
+        "Id": "ArchLinux",
+        "License": "LGPL",
+        "Name": "ArchLinux",
+        "Name[es]": "ArchLinux",
+        "Name[zh_TW]": "ArchLinux",
+        "Version": "6.0.0",
+        "Website": "https://plasma.kde.org"
+    },
+    "X-Plasma-API": "5.0"
+}
